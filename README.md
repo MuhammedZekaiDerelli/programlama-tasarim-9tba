@@ -5,7 +5,7 @@
  1. Basla
  2. Sistem şifresini ("sistem_siresi=1234") belirle.
  3. Kullanıcıdan şifre bilgisini al (sifre)
- 4. Eger sifre==sistem_sifresi ise ekrana `Giris Basarili` yazdir
+ 4. Eger sifre==sistem_sifresi ise ekrana "Giris Basarili" yazdir
  5. Ekrana "Hatali sifre girdiniz, tekrar deneyiniz." yazdir ve 3. adima git
  Bitir
 
@@ -58,7 +58,7 @@ girdi = "EvEt"
 
 if girdi == "evet":
 print("İşlem onaylandı.") # Bu blok çalışmaz
-# Yöntem B
+ Yöntem B
 temiz_girdi = girdi.lower()
 if temiz_girdi == "evet":
 print("İşlem başarıyla onaylandı.") # Bu blok kararlı bir şekilde çalışır.
